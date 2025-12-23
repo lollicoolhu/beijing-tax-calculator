@@ -1,0 +1,5 @@
+{
+  "name": "Beijing Tax Calculator Pro",
+  "description": "A comprehensive Individual Income Tax (IIT) calculator tailored for Beijing, China. Features real-time calculation, social insurance breakdowns, 2024/2025 limit logic, and AI-powered tax planning advice.",
+  "requestFramePermissions": []
+}
